@@ -41,8 +41,8 @@ Inspire: <text for the Inspire step>
 Aspire: <text for the Aspire step>
 ```
 
-4. I publish only one script per verse. Revise until I explicitly approve one. If it is unclear which draft I mean, ask. Do not create, commit, or push episode files before approval.
-5. Save only the approved script, one per verse, as `docs/episodes/YYYY-MM-DD-title-slug.xml`, using today's date and the XML format below. Escape special XML characters. Never overwrite an existing episode.
+4. I publish only one script per verse. When I pick a draft, save it exactly as shown to me, unedited, to `records/YYYY-MM-DD-title-slug.md` in the private repository `mrrawhaley/the-will-and-the-way-records`. Put `<!-- AI-generated draft by Claude -->` on the first line, commit with a message starting `Draft:`, push to `main`, and give me the link. Then stop.
+5. I edit that file myself. Do not rewrite, polish, or suggest wording for it. Wait until I say it is approved, then pull my version and run `python3 compare.py records/NAME.md` in the records repository. Commit and push the resulting change log. Save my text, word for word, as `docs/episodes/YYYY-MM-DD-title-slug.xml` in this repository, using the same file name and the XML format below. Point out possible typos before publishing, but leave the fixes to me. Escape special XML characters. Never overwrite an existing episode. Never publish without my approval.
 6. Run `python3 build_feed.py` to update `docs/feed.xml`. Do not edit the feed by hand. Each feed item's title is the episode title followed by the verse reference in parentheses, and its description is the Inspire text.
 7. Commit the episode file and the feed together and push to `main`. If you can only push to another branch, open a pull request and tell me that nothing is live until it is merged.
 8. Report the public link for the episode and for the feed. If any step fails, stop and tell me.

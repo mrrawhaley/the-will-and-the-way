@@ -30,8 +30,8 @@ Quote the New American Standard Bible (NASB), 1995 edition. Do not use the 2020 
 
 ## Workflow
 1. Get the Bible verse(s), or choose them using the criteria above.
-2. Generate four scripts, using `script_examples.txt` for tone and format. If that file is missing, tell me.
-3. Show me the scripts in this format, then stop and wait:
+2. For each verse, draft four scripts, each taking a different angle, using `script_examples.txt` for tone and format. If that file is missing, tell me.
+3. Number the drafts and show them to me in this format, then stop and wait:
 
 ```
 Title: <text for the title>
@@ -41,11 +41,11 @@ Inspire: <text for the Inspire step>
 Aspire: <text for the Aspire step>
 ```
 
-4. Revise until I explicitly approve. Do not create, commit, or push episode files before approval.
-5. Save each approved episode as its own file, `docs/episodes/YYYY-MM-DD-title-slug.xml`, using today's date and the XML format below. Escape special XML characters. Never overwrite an existing episode.
+4. I publish only one script per verse. Revise until I explicitly approve one. If it is unclear which draft I mean, ask. Do not create, commit, or push episode files before approval.
+5. Save only the approved script, one per verse, as `docs/episodes/YYYY-MM-DD-title-slug.xml`, using today's date and the XML format below. Escape special XML characters. Never overwrite an existing episode.
 6. Run `python3 build_feed.py` to update `docs/feed.xml`. Do not edit the feed by hand.
-7. Commit the episode files and the feed together and push to `main`. If you can only push to another branch, open a pull request and tell me that nothing is live until it is merged.
-8. Report the public link for each episode and for the feed. If any step fails, stop and tell me.
+7. Commit the episode file and the feed together and push to `main`. If you can only push to another branch, open a pull request and tell me that nothing is live until it is merged.
+8. Report the public link for the episode and for the feed. If any step fails, stop and tell me.
 
 ## XML format
 The `<verse>` tag has three child elements:

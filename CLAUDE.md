@@ -43,7 +43,7 @@ Aspire: <text for the Aspire step>
 
 4. I publish only one script per verse. Revise until I explicitly approve one. If it is unclear which draft I mean, ask. Do not create, commit, or push episode files before approval.
 5. Save only the approved script, one per verse, as `docs/episodes/YYYY-MM-DD-title-slug.xml`, using today's date and the XML format below. Escape special XML characters. Never overwrite an existing episode.
-6. Run `python3 build_feed.py` to update `docs/feed.xml`. Do not edit the feed by hand.
+6. Run `python3 build_feed.py` to update `docs/feed.xml`. Do not edit the feed by hand. Each feed item's title is the episode title followed by the verse reference in parentheses, and its description is the Inspire text.
 7. Commit the episode file and the feed together and push to `main`. If you can only push to another branch, open a pull request and tell me that nothing is live until it is merged.
 8. Report the public link for the episode and for the feed. If any step fails, stop and tell me.
 

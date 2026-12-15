@@ -62,12 +62,11 @@ def main():
         rel="self", type="application/rss+xml")
     for date, url, ep in episodes:
         item = add(channel, "item")
-        add(item, "title", ep["title"])
+        add(item, "title", f"{ep['title']} ({ep['verse/reference']})")
         add(item, "link", url)
         add(item, "guid", url, isPermaLink="true")
         add(item, "pubDate", date)
-        add(item, "description", f"{ep['verse/text']} ({ep['verse/reference']}, "
-            f"{ep['verse/version']}) Aspire: {ep['aspire']}")
+        add(item, "description", ep["inspire"])
 
     ET.indent(rss)
     ET.ElementTree(rss).write(FEED, encoding="utf-8", xml_declaration=True)

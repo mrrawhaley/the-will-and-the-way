@@ -47,6 +47,12 @@ Aspire: <text for the Aspire step>
 7. Commit the episode file and the feed together and push to `main`. If you can only push to another branch, open a pull request and tell me that nothing is live until it is merged.
 8. Report the public link for the episode and for the feed. If any step fails, stop and tell me.
 
+## Authorship
+- A draft I do not change substantially stays credited to Claude: the first line of its records file is `<!-- AI-generated draft by Claude -->`.
+- If I make substantial changes to a draft, I am the author. In the records repository, when saving my final text, replace that first line with `<!-- Author: mrrawhaley; based on an AI-generated draft by Claude -->`, and begin the commit message with `Author:` instead of `Draft:` (the original `Draft:` commit stays as it is; never rewrite history).
+- I decide whether my changes are substantial. If I have not said, read the change log from `compare.py` and ask me. Never decide for me.
+- Do not add authorship lines to the episode XML or the feed.
+
 ## XML format
 The `<verse>` tag has three child elements:
 - `<reference>`: the book, chapter, and verse reference (e.g., "John 3:16")
